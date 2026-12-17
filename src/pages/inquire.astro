@@ -5,10 +5,10 @@ import { site, inquiry } from "../data/site";
 // Sends to PUBLIC_FORM_ENDPOINT (Formspree, Basin, a Supabase function or similar).
 // With no endpoint set, sending opens the visitor's email app instead.
 const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? "";
-const subject = `Project inquiry for ${site.fullName}`;
+const subject = `Project enquiry for ${site.fullName}`;
 ---
 
-<Base title="Inquire" description={`Tell ${site.fullName} about your house or apartment.`}>
+<Base title="Enquire" description={`Tell ${site.fullName} about your house or flat.`}>
   <div class="wrap layout">
     <header>
       <h1 class="display h1">Tell us about your house</h1>
@@ -46,7 +46,7 @@ const subject = `Project inquiry for ${site.fullName}`;
           <span>Kind of project</span>
           <select name="project_type">{inquiry.types.map((t) => <option>{t}</option>)}</select>
         </label>
-        <label class="field"><span>Where is it</span><input name="location" placeholder="Town or neighborhood" /></label>
+        <label class="field"><span>Where is it</span><input name="location" placeholder="Town or village" /></label>
       </div>
       <label class="field">
         <span>Which rooms <span class="hint">(or the whole house)</span></span>
@@ -67,7 +67,7 @@ const subject = `Project inquiry for ${site.fullName}`;
         <textarea name="message" rows="6" placeholder="How you use the house, what isn't working, rooms or pictures you love"></textarea>
       </label>
       <div class="actions">
-        <button class="btn btn-primary" type="submit">Send inquiry</button>
+        <button class="btn btn-primary" type="submit">Send enquiry</button>
         <p class="status" role="status" aria-live="polite"></p>
       </div>
     </form>

@@ -4,13 +4,13 @@
 export const site = {
   name: "Calloway Reyes",
   fullName: "Calloway Reyes Interiors",
-  tagline: "Residential interiors in the Hudson Valley and New York",
+  tagline: "Residential interiors in Somerset, Bath and Bristol",
   description:
-    "Calloway Reyes is a small interior design studio in Hudson, New York, designing calm, hard-wearing homes with natural materials, local makers and a lot of daylight.",
+    "Calloway Reyes is a small interior design studio in Frome, Somerset, designing calm, hard-wearing homes with natural materials, local makers and a lot of daylight.",
   email: "studio@callowayreyes.example",
-  phone: "(518) 555-0119",
-  phoneHref: "+15185550119",
-  address: { street: "61 Warren Street, Second Floor", city: "Hudson", region: "NY", postal: "12534", country: "US" },
+  phone: "01632 960119",
+  phoneHref: "+441632960119",
+  address: { street: "14 Catherine Hill, first floor", city: "Frome", region: "Somerset", postal: "BA11 1BY", country: "GB" },
   nav: [
     { href: "/projects", label: "Projects" },
     { href: "/services", label: "Services" },
@@ -20,10 +20,10 @@ export const site = {
 
 export const intro = {
   title: "Rooms that get better the longer you live in them",
-  text: "Calloway Reyes is Nadia Calloway and Tomas Reyes, designing homes in the Hudson Valley and New York City since 2015. Limewash, oak, linen and stone, chosen to wear in rather than wear out.",
+  text: "Calloway Reyes is Nadia Calloway and Tomas Reyes, designing homes across Somerset, Bath and Bristol since 2015. Limewash, oak, linen and stone, chosen to wear in rather than wear out.",
 };
 
-// Drawn room views. `kind` picks the drawing; the palette colors the planes.
+// Drawn room views. `kind` picks the drawing; the palette colours the planes.
 export type Palette = { wall: string; floor: string; trim: string; fabric: string; wood: string; accent: string; light: string };
 export type View = { kind: "living" | "kitchen" | "bedroom" | "bath" | "dining" | "hall"; caption: string; palette: Palette };
 export type Material = { name: string; color: string };
@@ -54,13 +54,13 @@ export const projects: Project[] = [
     slug: "orchard-lane-farmhouse",
     cover: 0,
     name: "Orchard Lane Farmhouse",
-    location: "Ghent, New York",
+    location: "Nunney, Somerset",
     year: 2026,
     type: "Whole house",
     summary: "An 1840s farmhouse opened up for a family of five, keeping its wide pine floors and low ceilings.",
     brief: [
       "The house had been divided into small rooms over a century of additions. The family wanted one place to cook and eat together, and a quiet room for each of them.",
-      "We took down two later partitions, moved the kitchen into the old summer kitchen, and kept every original floorboard, re-laid where it had been patched.",
+      "We took down two later partitions, moved the kitchen into the old dairy, and kept every original floorboard, re-laid where it had been patched.",
     ],
     scope: ["Space planning", "Kitchen and bath design", "Joinery", "Furniture and lighting", "Art installation"],
     materials: [
@@ -71,27 +71,27 @@ export const projects: Project[] = [
       { name: "Olive wool boucle", color: "#6d7445" },
     ],
     credits: [
-      { role: "Builder", name: "Kinderhook Restoration Co." },
+      { role: "Builder", name: "Selwood Restoration" },
       { role: "Joinery", name: "Ashfield Woodworks" },
       { role: "Architect", name: "Studio Brennan Hale" },
     ],
     gallery: [
       { kind: "living", caption: "The front room, with the original fireplace and a sofa made locally to fit the low window", palette: limewash },
-      { kind: "kitchen", caption: "The kitchen in the old summer kitchen, soapstone counters and open oak shelves", palette: { ...limewash, accent: "#55595a" } },
+      { kind: "kitchen", caption: "The kitchen in the old dairy, soapstone worktops and open oak shelves", palette: { ...limewash, accent: "#55595a" } },
       { kind: "dining", caption: "A long table for seven under a pair of linen pendants", palette: limewash },
       { kind: "bedroom", caption: "The main bedroom under the eaves", palette: { ...limewash, fabric: "#c8cdb6" } },
     ],
   },
   {
-    slug: "perry-street-apartment",
+    slug: "lansdown-place-flat",
     cover: 1,
-    name: "Perry Street Apartment",
-    location: "West Village, New York",
+    name: "Lansdown Place Flat",
+    location: "Bath",
     year: 2025,
-    type: "Apartment",
-    summary: "A dark two-bedroom made warm with clay plaster, walnut and a lot of lamp light.",
+    type: "Flat",
+    summary: "A dark two-bedroom flat made warm with clay plaster, walnut and a lot of lamp light.",
     brief: [
-      "North-facing and on the second floor, the apartment would never be bright, so we stopped trying. Clay plaster, walnut and low lamps make it feel lit from inside.",
+      "North-facing and on the lower ground floor, the flat would never be bright, so we stopped trying. Clay plaster, walnut and low lamps make it feel lit from inside.",
       "Storage was built into every wall that could take it, so the rooms could stay nearly empty.",
     ],
     scope: ["Renovation", "Joinery", "Furniture and lighting", "Styling"],
@@ -115,13 +115,13 @@ export const projects: Project[] = [
     slug: "river-road-house",
     cover: 1,
     name: "River Road House",
-    location: "Tivoli, New York",
+    location: "Bradford-on-Avon, Wiltshire",
     year: 2025,
     type: "New build",
-    summary: "A new house above the Hudson, where every room is planned around a view of the water.",
+    summary: "A new house above the River Avon, where every room is planned around a view of the water.",
     brief: [
       "The architects gave the house long windows on the river side; our job was to make the rooms sit quietly behind them and not compete.",
-      "Floors, walls and joinery are all close in tone, so the view is the only strong color in the house.",
+      "Floors, walls and joinery are all close in tone, so the view is the only strong colour in the house.",
     ],
     scope: ["Interior architecture", "Kitchen and bath design", "Furniture", "Landscape coordination"],
     materials: [
@@ -132,49 +132,49 @@ export const projects: Project[] = [
     ],
     credits: [
       { role: "Architect", name: "Vale and Ostrom Architects" },
-      { role: "Builder", name: "Red Hook Building Company" },
+      { role: "Builder", name: "Avon Vale Building Company" },
     ],
     gallery: [
       { kind: "living", caption: "The river room, with low furniture under a long window", palette: stone },
-      { kind: "bath", caption: "A limestone bath with a window at tub height", palette: stone },
+      { kind: "bath", caption: "A limestone bathroom with a window at bath height", palette: stone },
       { kind: "kitchen", caption: "The kitchen, steel and fumed oak", palette: { ...stone, accent: "#3b3d3c" } },
     ],
   },
   {
-    slug: "carroll-gardens-parlor",
+    slug: "clifton-drawing-room",
     cover: 0,
-    name: "Carroll Gardens Parlor",
-    location: "Brooklyn, New York",
+    name: "Clifton Drawing Room",
+    location: "Clifton, Bristol",
     year: 2024,
     type: "Room refresh",
-    summary: "A brownstone parlor floor in deep green-gray, for a couple who read in the evenings.",
+    summary: "A Georgian first-floor drawing room in deep green-grey, for a couple who read in the evenings.",
     brief: [
-      "The parlor had good bones and tired paint. The couple wanted a room for long evenings, so we went dark on the walls and warm everywhere else.",
+      "The drawing room had good bones and tired paint. The couple wanted a room for long evenings, so we went dark on the walls and warm everywhere else.",
       "The work took eleven weeks and no walls moved.",
     ],
-    scope: ["Color and finishes", "Furniture", "Lighting", "Art and objects"],
+    scope: ["Colour and finishes", "Furniture", "Lighting", "Art and objects"],
     materials: [
-      { name: "Paint, Slate Harbor", color: "#3c4446" },
+      { name: "Paint, Slate Harbour", color: "#3c4446" },
       { name: "Tobacco velvet", color: "#8d6a45" },
       { name: "Aged brass", color: "#b38b4d" },
       { name: "Oatmeal wool", color: "#c9bfae" },
     ],
-    credits: [{ role: "Painter", name: "Bergen Street Decorating" }],
+    credits: [{ role: "Decorator", name: "Whiteladies Decorating" }],
     gallery: [
-      { kind: "living", caption: "The parlor in Slate Harbor, with the original plaster ceiling", palette: ink },
-      { kind: "dining", caption: "The back parlor, now a reading table", palette: ink },
+      { kind: "living", caption: "The drawing room in Slate Harbour, with the original plaster ceiling", palette: ink },
+      { kind: "dining", caption: "The back room, now a reading table", palette: ink },
     ],
   },
   {
-    slug: "millbrook-guest-cottage",
+    slug: "mells-garden-cottage",
     cover: 0,
-    name: "Millbrook Guest Cottage",
-    location: "Millbrook, New York",
+    name: "Mells Garden Cottage",
+    location: "Mells, Somerset",
     year: 2024,
     type: "Whole house",
     summary: "A one-room cottage for visiting family, with a sleeping loft and a kitchen in a single cabinet.",
     brief: [
-      "Four hundred square feet for guests who stay a week at a time. Everything folds, slides or does two jobs, and nothing looks like it does.",
+      "Thirty-seven square metres for guests who stay a week at a time. Everything folds, slides or does two jobs, and nothing looks like it does.",
     ],
     scope: ["Space planning", "Joinery", "Furniture", "Linens and styling"],
     materials: [
@@ -199,13 +199,13 @@ export const services = [
   },
   {
     name: "Room refresh",
-    text: "One or two rooms, no building work. Color, furniture, lighting and the right rug, with a plan you can follow yourself or that we install for you.",
-    fee: "From $6,500 a room",
+    text: "One or two rooms, no building work. Colour, furniture, lighting and the right rug, with a plan you can follow yourself or that we install for you.",
+    fee: "From £5,000 a room, including VAT",
   },
   {
     name: "Consultation",
     text: "Two hours at your home, a written list of what we'd change and where to find it. Good before buying a house or starting a renovation.",
-    fee: "$650, taken off the fee if you go ahead",
+    fee: "£495 including VAT, taken off the fee if you go ahead",
   },
 ];
 
@@ -222,14 +222,14 @@ export const feesNote = "Sample fees for this template. Replace them with your o
 // Fictional publications and quotes for this template.
 export const press = [
   { outlet: "Valley House Journal", title: "A farmhouse that kept its floors", date: "Spring 2026", quote: "Calloway Reyes treat old houses like good furniture: cleaned, mended, never sanded smooth.", project: "orchard-lane-farmhouse" },
-  { outlet: "The Interior Ledger", title: "Ten studios to know in the Hudson Valley", date: "January 2026", quote: "Rooms that look like they were always this way, which is the hardest trick in the business.", project: "" },
-  { outlet: "City Rooms Quarterly", title: "Dark by design", date: "Fall 2025", quote: "A north-facing apartment that gave up on brightness and found something better.", project: "perry-street-apartment" },
-  { outlet: "Northeast Home Review", title: "Small rooms, long stays", date: "Summer 2024", quote: "Four hundred square feet that never feel like a compromise.", project: "millbrook-guest-cottage" },
+  { outlet: "The Interior Ledger", title: "Ten studios to know in the West Country", date: "January 2026", quote: "Rooms that look like they were always this way, which is the hardest trick in the business.", project: "" },
+  { outlet: "City Rooms Quarterly", title: "Dark by design", date: "Autumn 2025", quote: "A north-facing flat that gave up on brightness and found something better.", project: "lansdown-place-flat" },
+  { outlet: "West Country Home Review", title: "Small rooms, long stays", date: "Summer 2024", quote: "Thirty-seven square metres that never feel like a compromise.", project: "mells-garden-cottage" },
 ];
 export const pressNote = "Publications and quotes are fictional, written for this template.";
 
 export const inquiry = {
-  types: ["Whole house", "Renovation", "New build", "Apartment", "One or two rooms", "Consultation"],
-  budgets: ["Under $50,000", "$50,000 to $150,000", "$150,000 to $400,000", "Over $400,000", "Not sure yet"],
+  types: ["Whole house", "Renovation", "New build", "Flat", "One or two rooms", "Consultation"],
+  budgets: ["Under £40,000", "£40,000 to £120,000", "£120,000 to £300,000", "Over £300,000", "Not sure yet"],
   timelines: ["As soon as possible", "In the next 6 months", "6 to 12 months", "Next year or later"],
 };

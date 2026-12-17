@@ -35,7 +35,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -71,7 +71,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
               </li>
             ))
           }
-          <li><a class="inquire" href="/inquire" aria-current={path === "/inquire" ? "page" : undefined}>Inquire</a></li>
+          <li><a class="inquire" href="/inquire" aria-current={path === "/inquire" ? "page" : undefined}>Enquire</a></li>
         </ul>
       </nav>
     </header>
@@ -82,7 +82,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
       <div class="wrap grid">
         <p class="f-logo display">{site.name}</p>
         <div>
-          <p>{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.postal}</p>
+          <p>{site.address.street}<br />{site.address.city} {site.address.postal}</p>
           <p class="muted">Studio visits by appointment</p>
         </div>
         <div>
@@ -91,7 +91,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
         </div>
         <ul>
           {site.nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
-          <li><a href="/inquire">Inquire</a></li>
+          <li><a href="/inquire">Enquire</a></li>
         </ul>
       </div>
       <p class="wrap legal">&copy; {new Date().getFullYear()} {site.fullName}</p>

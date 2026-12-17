@@ -16,7 +16,7 @@ No gradients, glows, gradient text, emoji, pill badges, uppercase tracked labels
 
 ## Direction
 
-- Product: a two-person residential interior design studio in the Hudson Valley, for homeowners looking at past work and starting a project
+- Product: a two-person residential interior design studio in Somerset, for homeowners looking at past work and starting a project
 - Character: considered, tactile, quietly confident
 - World: limewash, travertine, oak, linen and brass; limestone neutrals with deep olive as the one accent
 - Moments: the large drawn rooms, each project in its own palette, and the gallery on every project page
@@ -25,12 +25,12 @@ No gradients, glows, gradient text, emoji, pill badges, uppercase tracked labels
 ## Changes
 
 - Spacing: home process in three columns with room for each title
-- Color: no change needed (olive only on the primary button and the Inquire link; the rooms carry the color)
+- Color: no change needed (olive only on the primary button and the Enquire link; the rooms carry the colour)
 - Copy: no change needed
 - Type: no change needed (Gilda Display for headlines only, Commissioner at 400 and 500)
-- Layout: each project has a `cover` view, so lists show a living room, an entry hall, a limestone bath, a dark parlor and a cottage kitchen; the gallery is 2:1 on desktop (4:3 on phones) so the caption and thumbnails sit on the same screen
+- Layout: each project has a `cover` view, so lists show a living room, an entry hall, a limestone bath, a dark drawing room and a cottage kitchen; the gallery is 2:1 on desktop (4:3 on phones) so the caption and thumbnails sit on the same screen
 - Details: no change needed
 - Motion: no change needed (opacity and color transitions only)
 
-screenshot-2: Perry Street Apartment gallery with its caption and thumbnails
+screenshot-2: Lansdown Place Flat gallery with its caption and thumbnails
 screenshot-3: Services and fees page
